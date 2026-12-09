@@ -1,8 +1,8 @@
 # LDPad Mapper for Android
 
-**LDPad Mapper** is an Android mouse and keyboard utility project. The app includes input-device diagnostics, mouse sensitivity settings, profile import, an ongoing mapping status notification, and an in-app update checker.
+**LDPad Mapper** is an Android mouse and keyboard utility project. The app includes input-device diagnostics, mouse sensitivity settings, profile import, accessibility permission onboarding, a movable floating quick menu, Call of Duty Mobile launch shortcuts, an ongoing mapping status notification, and an in-app update checker.
 
-- Current app version: **0.2.0** (version code `2`)
+- Current app version: **0.3.0** (version code `3`)
 - Release channel: `beta`
 - Android package: `com.example.ldpadmapper`
 - Platform: Android 9+ (API 28+)
