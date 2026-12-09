@@ -1,27 +1,34 @@
-# LDPad Mapper — Releases
+# LDPad Mapper for Android
 
-این مخزن فقط برای **اطلاعات نسخه و فایل‌های انتشار عمومی** است. سورس برنامه در مخزن جداگانه و خصوصی باقی می‌ماند.
+**LDPad Mapper** is an Android mouse and keyboard utility project. The app includes input-device diagnostics, mouse sensitivity settings, profile import, an ongoing mapping status notification, and an in-app update checker.
 
-## وضعیت فعلی
+- Current app version: **0.2.0** (version code `2`)
+- Release channel: `beta`
+- Android package: `com.example.ldpadmapper`
+- Platform: Android 9+ (API 28+)
+- Release status: build succeeded; public APK asset upload is still pending.
 
-- نسخه ثبت‌شده در سورس: **0.1.0** (کد نسخه: `1`)
-- کانال: `beta`
-- وضعیت APK عمومی: هنوز منتشر نشده است.
+## Download and updates
 
-## نشانی بررسی آپدیت
-
-برنامه می‌تواند فایل زیر را برای بررسی نسخه جدید بخواند:
+The app checks this public JSON manifest for the latest version:
 
 `https://raw.githubusercontent.com/abolfazlzebhi806-ui/LDPadMapper-Releases/main/latest.json`
 
-ساختار `latest.json` شامل شناسه برنامه، شماره نسخه، توضیحات تغییرات، لینک دانلود و SHA-256 است. تا زمانی که `downloadUrl` مقدار `null` دارد، نسخه قابل دانلودی منتشر نشده و برنامه نباید دکمه دانلود فعال نشان دهد.
+The updater only enables APK download after a public release asset URL and its SHA-256 checksum are published. At the moment, `downloadUrl` and `sha256` are intentionally null because the APK has not yet been attached to a public GitHub Release.
 
-## انتشار نسخه جدید
+## Search keywords
 
-برای هر انتشار:
-1. APK نهایی را در GitHub Releases همین مخزن به‌عنوان فایل پیوست قرار دهید.
-2. مقدارهای `versionName` و `versionCode` و `releaseNotes` را در `latest.json` به‌روزرسانی کنید.
-3. `downloadUrl` را روی لینک مستقیم APK و `sha256` را روی هش واقعی همان فایل قرار دهید.
-4. `publishedAt` را با زمان انتشار UTC پر کنید.
+LDPad Mapper, LDPadMapper APK, Android mouse keyboard mapper, Android mouse sensitivity, Android input device tester, Android keyboard and mouse utility, Android app updater.
 
-**نکته شبکه:** دسترسی به GitHub و دامنه `raw.githubusercontent.com` از همه شبکه‌ها، از جمله بعضی اتصال‌های داخل ایران، تضمین‌شده نیست. پیش از اتکا به آپدیت درون‌برنامه‌ای باید دسترسی دریافت فایل و دانلود APK روی همان شبکه آزمایش شود.
+## Network availability
+
+GitHub and `raw.githubusercontent.com` availability can vary by network and region. Access from every Iranian ISP is not guaranteed; the update endpoint and APK download should be tested on the intended connections before relying on them.
+
+## Release procedure
+
+1. Attach the APK to a GitHub Release in this repository.
+2. Set `downloadUrl` to the direct APK asset URL in `latest.json`.
+3. Set `sha256` to the exact SHA-256 digest of that APK.
+4. Set `publishedAt` to the UTC publication timestamp.
+
+Do not publish an APK URL or checksum unless the asset is publicly downloadable and the checksum has been verified.
