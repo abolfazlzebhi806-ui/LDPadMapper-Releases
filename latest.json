@@ -1,10 +1,10 @@
 {
   "appId": "com.example.ldpadmapper",
-  "versionName": "0.3.0",
-  "versionCode": 3,
+  "versionName": "0.4.0",
+  "versionCode": 4,
   "minimumSupportedVersionCode": 1,
   "channel": "beta",
-  "releaseNotes": "LDPad Mapper 0.3.0: prominent accessibility permission onboarding, movable floating quick menu, settings shortcut, and Call of Duty Mobile launch shortcut. The APK builds successfully but is not yet attached to a public release; downloadUrl and sha256 remain null until upload.",
+  "releaseNotes": "LDPad Mapper 0.4.0: custom floating-menu button editor. Add up to six utility shortcuts, edit their labels and actions, reorder or remove them, and refresh the menu immediately. APK build succeeded; public Release asset upload is still pending, so downloadUrl and sha256 remain null.",
   "downloadUrl": null,
   "sha256": null,
   "mandatory": false,
