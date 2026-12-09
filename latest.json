@@ -1,10 +1,10 @@
 {
   "appId": "com.example.ldpadmapper",
-  "versionName": "0.2.0",
-  "versionCode": 2,
+  "versionName": "0.3.0",
+  "versionCode": 3,
   "minimumSupportedVersionCode": 1,
   "channel": "beta",
-  "releaseNotes": "LDPad Mapper 0.2.0: in-app version check, verified APK download flow, and user-confirmed Android installation. APK binary is built successfully but is not yet attached to a public release; downloadUrl and sha256 remain null until upload.",
+  "releaseNotes": "LDPad Mapper 0.3.0: prominent accessibility permission onboarding, movable floating quick menu, settings shortcut, and Call of Duty Mobile launch shortcut. The APK builds successfully but is not yet attached to a public release; downloadUrl and sha256 remain null until upload.",
   "downloadUrl": null,
   "sha256": null,
   "mandatory": false,
