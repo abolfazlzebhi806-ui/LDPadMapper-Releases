@@ -1,0 +1,12 @@
+{
+  "appId": "com.example.ldpadmapper",
+  "versionName": "0.1.0",
+  "versionCode": 1,
+  "minimumSupportedVersionCode": 1,
+  "channel": "stable",
+  "releaseNotes": "Initial update metadata. No public APK has been published yet.",
+  "downloadUrl": null,
+  "sha256": null,
+  "mandatory": false,
+  "publishedAt": null
+}
