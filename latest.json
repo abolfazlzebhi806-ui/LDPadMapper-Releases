@@ -3,7 +3,7 @@
   "versionName": "0.1.0",
   "versionCode": 1,
   "minimumSupportedVersionCode": 1,
-  "channel": "stable",
+  "channel": "beta",
   "releaseNotes": "Initial update metadata. No public APK has been published yet.",
   "downloadUrl": null,
   "sha256": null,
